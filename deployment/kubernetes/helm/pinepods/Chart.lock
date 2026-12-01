@@ -1,9 +1,9 @@
 dependencies:
 - name: postgresql
   repository: https://charts.bitnami.com/bitnami
-  version: 18.12.25
+  version: 18.12.31
 - name: valkey
   repository: https://charts.bitnami.com/bitnami
-  version: 6.3.19
-digest: sha256:49129c762f5bb3abb416e740ae1df6583c0152a17b68e12b414ab8dd0a3d0606
-generated: "2026-11-22T23:29:29.614515797Z"
+  version: 6.3.21
+digest: sha256:0c9b8dcee409639bb1e7655afcf555ffa657ca097e8a836e228a9d67dbd41613
+generated: "2026-12-01T12:23:41.421439265Z"

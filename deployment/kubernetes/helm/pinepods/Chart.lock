@@ -4,6 +4,6 @@ dependencies:
   version: 18.12.31
 - name: valkey
   repository: https://charts.bitnami.com/bitnami
-  version: 6.3.21
-digest: sha256:0c9b8dcee409639bb1e7655afcf555ffa657ca097e8a836e228a9d67dbd41613
-generated: "2026-12-01T12:23:41.421439265Z"
+  version: 7.0.1
+digest: sha256:459cc46638cf6fd655f32b267bc4a53b61168e05fee9b5d124138fa32c3a73f9
+generated: "2026-12-06T23:39:57.786944519Z"

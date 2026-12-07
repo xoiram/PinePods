@@ -8,6 +8,6 @@ dependencies:
     repository: https://charts.bitnami.com/bitnami
     condition: postgresql.enabled
   - name: valkey
-    version: 6.3.21
+    version: 7.0.1
     repository: https://charts.bitnami.com/bitnami
     condition: valkey.enabled
